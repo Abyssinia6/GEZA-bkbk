@@ -4,5 +4,6 @@ import { validateRegistrationRegex ,sanitizeInputData} from '../middleware/Secur
 
 const router= Router();
 
-router.post('/register', validateRegistrationRegex, sanitizeInputData, register);
+router.post('/register', sanitizeInputData, validateRegistrationRegex, register);
+
 export default router;
