@@ -1,6 +1,6 @@
 import type {Request, Response} from 'express';
 import {supabase}  from'../config/supabase.js';
-//async makes the systme to not freez untile the db responds
+//async makes the systme to not freez untile the db responds and perform all task in parallel
 export const register= async (req:Request, res:Response)=>{
     //this makes the system to grab fullname,emale from requested json
     const{fullname,email,phone,password,idNumber,role,location}=req.body;
